@@ -1,4 +1,4 @@
-# The Instagram agent skill, by NateGold
+# The Instagram agent skill, by Nate Gold
 
 Thirteen Claude skills that help you run an Instagram account. Free, MIT
 licensed, no signup, no API key, nothing to connect.
@@ -326,7 +326,7 @@ templates/voice.md                 your voice profile. Fill this in first.
 
 ## Credit
 
-Shared by NateGold ([@nategold.ai](https://www.tiktok.com/@nategold.ai)).
+Shared by Nate Gold ([nategold.ai](https://nategold.ai)).
 
 Based on the original by Jake Schincariol, [opusjake.ai](https://opusjake.ai),
 at [Jakeschincariol/instagram-agent-skill](https://github.com/Jakeschincariol/instagram-agent-skill).
